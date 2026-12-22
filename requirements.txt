@@ -17,7 +17,7 @@ pyasn1-modules==0.0.8
 pyparsing==2.1.10
 python-http-client==2.2.1
 pytz==2016.10
-PyYAML==3.12
+PyYAML==5.4
 requests==2.1.0
 rsa==3.4.2
 sendgrid==3.6.3
